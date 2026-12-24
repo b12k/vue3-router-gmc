@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://b12k.github.io/vue3-router-gmc/sitemap.xml
