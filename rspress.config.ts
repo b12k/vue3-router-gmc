@@ -1,10 +1,10 @@
 import { defineConfig } from '@rspress/core';
 
 export default defineConfig({
-  base: '/vue3-router-gmc/',
+  base: '/',
   description: 'Vue 3 Router - Get Matched Components',
   root: 'docs',
-  siteOrigin: 'https://b12k.github.io',
+  siteOrigin: 'https://vue3-router-gmc.b12k.com',
   themeConfig: {
     socialLinks: [
       {
